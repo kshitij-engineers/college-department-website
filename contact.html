@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | KIET CSE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">KIET</a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="laboratories.html">Laboratories</a></li>
+            <li><a href="notices.html">Notices</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-banner">
+        <h1>Contact Us</h1>
+        <p>We would be happy to hear from you</p>
+    </section>
+
+    <section class="section contact-section">
+
+        <div class="contact-info">
+            <h2>Department Information</h2>
+
+            <p><strong>University:</strong>
+                KIET Deemed to be University
+            </p>
+
+            <p><strong>Department:</strong>
+                Computer Science & Engineering
+            </p>
+
+            <p><strong>Location:</strong>
+                Ghaziabad, Uttar Pradesh, India
+            </p>
+
+            <p>
+                For official contact details,
+                please visit the university website.
+            </p>
+        </div>
+
+        <div class="contact-form-container">
+
+            <h2>Send a Message</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message"
+                          placeholder="Write your message"
+                          rows="5" required></textarea>
+
+                <button type="submit" class="btn">
+                    Submit
+                </button>
+
+                <p id="formMessage" aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; <span id="year"></span> KIET Deemed to be University</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
